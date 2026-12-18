@@ -1,0 +1,2006 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xmeml>
+<xmeml version="5">
+  <sequence id="sequence-1">
+    <name>Beyond Classified 01 - 720p</name>
+    <duration>12857</duration>
+    <rate>
+      <timebase>24</timebase>
+      <ntsc>FALSE</ntsc>
+    </rate>
+    <timecode>
+      <rate>
+        <timebase>24</timebase>
+        <ntsc>FALSE</ntsc>
+      </rate>
+      <string>00:00:00:00</string>
+      <frame>0</frame>
+      <displayformat>NDF</displayformat>
+    </timecode>
+    <media>
+      <video>
+        <format>
+          <samplecharacteristics>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <width>1280</width>
+            <height>720</height>
+            <anamorphic>FALSE</anamorphic>
+            <pixelaspectratio>square</pixelaspectratio>
+            <fielddominance>none</fielddominance>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="clipitem-1">
+            <name>01  Navy cockpit audio</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>223</end>
+            <in>0</in>
+            <out>223</out>
+            <file id="file-1">
+              <name>Beyond-Classified-E01.mp4</name>
+              <pathurl>file://localhost/BeyondClassified/Videos/Beyond-Classified-E01.mp4</pathurl>
+              <rate>
+                <timebase>24</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>12857</duration>
+              <media>
+                <video>
+                  <samplecharacteristics>
+                    <rate>
+                      <timebase>24</timebase>
+                      <ntsc>FALSE</ntsc>
+                    </rate>
+                    <width>1280</width>
+                    <height>720</height>
+                    <anamorphic>FALSE</anamorphic>
+                    <pixelaspectratio>square</pixelaspectratio>
+                    <fielddominance>none</fielddominance>
+                  </samplecharacteristics>
+                </video>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-2">
+            <name>02  What did they see?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>223</start>
+            <end>465</end>
+            <in>223</in>
+            <out>465</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-3">
+            <name>03  A different flight</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>465</start>
+            <end>699</end>
+            <in>465</in>
+            <out>699</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-4">
+            <name>04  The Pentagon UFO Files</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>699</start>
+            <end>875</end>
+            <in>699</in>
+            <out>875</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-5">
+            <name>05  Off Southern California</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>875</start>
+            <end>1133</end>
+            <in>875</in>
+            <out>1133</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-6">
+            <name>06  The radio call</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1133</start>
+            <end>1388</end>
+            <in>1133</in>
+            <out>1388</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-7">
+            <name>07  White water</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1388</start>
+            <end>1672</end>
+            <in>1388</in>
+            <out>1672</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-8">
+            <name>08  About 40 feet</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1672</start>
+            <end>1951</end>
+            <in>1672</in>
+            <out>1951</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-9">
+            <name>09  One jet descends</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1951</start>
+            <end>2173</end>
+            <in>1951</in>
+            <out>2173</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-10">
+            <name>10  “And when it gets right in front of me, it just disappears.”</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2173</start>
+            <end>2393</end>
+            <in>2173</in>
+            <out>2393</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-11">
+            <name>11  60 miles away</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2393</start>
+            <end>2638</end>
+            <in>2393</in>
+            <out>2638</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-12">
+            <name>12  Distance ÷ time</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2638</start>
+            <end>2938</end>
+            <in>2638</in>
+            <out>2938</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-13">
+            <name>13  The later flight</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2938</start>
+            <end>3167</end>
+            <in>2938</in>
+            <out>3167</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-14">
+            <name>14  Watch the brackets</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3167</start>
+            <end>3386</end>
+            <in>3167</in>
+            <out>3386</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-15">
+            <name>15  Two moving targets</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3386</start>
+            <end>3622</end>
+            <in>3386</in>
+            <out>3622</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-16">
+            <name>16  A second puzzle</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3622</start>
+            <end>3838</end>
+            <in>3622</in>
+            <out>3838</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-17">
+            <name>17  Clouds and glare</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3838</start>
+            <end>4053</end>
+            <in>3838</in>
+            <out>4053</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-18">
+            <name>18  Cockpit audio</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4053</start>
+            <end>4259</end>
+            <in>4053</in>
+            <out>4259</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-19">
+            <name>19  What rotated?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4259</start>
+            <end>4485</end>
+            <in>4259</in>
+            <out>4485</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-20">
+            <name>20  A testable idea</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4485</start>
+            <end>4761</end>
+            <in>4485</in>
+            <out>4761</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-21">
+            <name>21  Find the dot</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4761</start>
+            <end>4961</end>
+            <in>4761</in>
+            <out>4961</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-22">
+            <name>22  Target acquisition</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4961</start>
+            <end>5172</end>
+            <in>4961</in>
+            <out>5172</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-23">
+            <name>23  How high is it?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>5172</start>
+            <end>5388</end>
+            <in>5172</in>
+            <out>5388</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-24">
+            <name>24  25,000 feet</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>5388</start>
+            <end>5665</end>
+            <in>5388</in>
+            <out>5665</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-25">
+            <name>25  About 13,000 feet</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>5665</start>
+            <end>5944</end>
+            <in>5665</in>
+            <out>5944</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-26">
+            <name>26  Watch the fence</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>5944</start>
+            <end>6184</end>
+            <in>5944</in>
+            <out>6184</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-27">
+            <name>27  A moving viewpoint</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>6184</start>
+            <end>6427</end>
+            <in>6184</in>
+            <out>6427</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-28">
+            <name>28  Speed versus identity</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>6427</start>
+            <end>6671</end>
+            <in>6427</in>
+            <out>6671</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-29">
+            <name>29  Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>6671</start>
+            <end>6935</end>
+            <in>6671</in>
+            <out>6935</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-30">
+            <name>30  $22 million</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>6935</start>
+            <end>7224</end>
+            <in>6935</in>
+            <out>7224</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-31">
+            <name>31  Pentagon releases UFO videos for the record</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>7224</start>
+            <end>7491</end>
+            <in>7224</in>
+            <out>7491</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-32">
+            <name>32  UFO videos have been officially released by Pentagon</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>7491</start>
+            <end>7719</end>
+            <in>7491</in>
+            <out>7719</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-33">
+            <name>33  “...it only scratches the surface of research and materials available.”</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>7719</start>
+            <end>7954</end>
+            <in>7719</in>
+            <out>7954</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-34">
+            <name>34  A musician weighs in</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>7954</start>
+            <end>8223</end>
+            <in>7954</in>
+            <out>8223</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-35">
+            <name>35  The public record</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>8223</start>
+            <end>8511</end>
+            <in>8223</in>
+            <out>8511</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-36">
+            <name>36  144 reports</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>8511</start>
+            <end>8813</end>
+            <in>8511</in>
+            <out>8813</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-37">
+            <name>37  One balloon</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>8813</start>
+            <end>9050</end>
+            <in>8813</in>
+            <out>9050</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-38">
+            <name>38  80 reports</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>9050</start>
+            <end>9330</end>
+            <in>9050</in>
+            <out>9330</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-39">
+            <name>39  Same clock?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>9330</start>
+            <end>9536</end>
+            <in>9330</in>
+            <out>9536</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-40">
+            <name>40  A near miss</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>9536</start>
+            <end>9797</end>
+            <in>9536</in>
+            <out>9797</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-41">
+            <name>41  Under oath</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>9797</start>
+            <end>10066</end>
+            <in>9797</in>
+            <out>10066</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-42">
+            <name>42  Safety in the air</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>10066</start>
+            <end>10332</end>
+            <in>10066</in>
+            <out>10332</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-43">
+            <name>43  A firsthand account</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>10332</start>
+            <end>10588</end>
+            <in>10332</in>
+            <out>10588</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-44">
+            <name>44  A reported program</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>10588</start>
+            <end>10866</end>
+            <in>10588</in>
+            <out>10866</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-45">
+            <name>45  “Human or nonhuman biologics?”</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>10866</start>
+            <end>11116</end>
+            <in>10866</in>
+            <out>11116</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-46">
+            <name>46  Where is the sample?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>11116</start>
+            <end>11387</end>
+            <in>11116</in>
+            <out>11387</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-47">
+            <name>47  The Pentagon’s finding</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>11387</start>
+            <end>11641</end>
+            <in>11387</in>
+            <out>11641</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-48">
+            <name>48  What would help?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>11641</start>
+            <end>11866</end>
+            <in>11641</in>
+            <out>11866</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-49">
+            <name>49  Match the sightlines</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>11866</start>
+            <end>12145</end>
+            <in>11866</in>
+            <out>12145</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-50">
+            <name>50  Three different questions</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>12145</start>
+            <end>12379</end>
+            <in>12145</in>
+            <out>12379</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-51">
+            <name>51  Your verdict</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>12379</start>
+            <end>12601</end>
+            <in>12379</in>
+            <out>12601</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-52">
+            <name>52  Area 51</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>12601</start>
+            <end>12857</end>
+            <in>12601</in>
+            <out>12857</out>
+            <file id="file-1" />
+            <sourcetrack>
+              <mediatype>video</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+      </video>
+      <audio>
+        <numOutputChannels>2</numOutputChannels>
+        <format>
+          <samplecharacteristics>
+            <depth>16</depth>
+            <samplerate>48000</samplerate>
+          </samplecharacteristics>
+        </format>
+        <track>
+          <clipitem id="clipitem-53">
+            <name>01  Navy cockpit audio</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>223</end>
+            <in>0</in>
+            <out>223</out>
+            <file id="file-2">
+              <name>Voice.wav</name>
+              <pathurl>file://localhost/BeyondClassified/Audio/Voice.wav</pathurl>
+              <rate>
+                <timebase>24</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>12857</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>1</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-54">
+            <name>02  What did they see?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>223</start>
+            <end>465</end>
+            <in>223</in>
+            <out>465</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-55">
+            <name>03  A different flight</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>465</start>
+            <end>699</end>
+            <in>465</in>
+            <out>699</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-56">
+            <name>04  The Pentagon UFO Files</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>699</start>
+            <end>875</end>
+            <in>699</in>
+            <out>875</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-57">
+            <name>05  Off Southern California</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>875</start>
+            <end>1133</end>
+            <in>875</in>
+            <out>1133</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-58">
+            <name>06  The radio call</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1133</start>
+            <end>1388</end>
+            <in>1133</in>
+            <out>1388</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-59">
+            <name>07  White water</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1388</start>
+            <end>1672</end>
+            <in>1388</in>
+            <out>1672</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-60">
+            <name>08  About 40 feet</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1672</start>
+            <end>1951</end>
+            <in>1672</in>
+            <out>1951</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-61">
+            <name>09  One jet descends</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>1951</start>
+            <end>2173</end>
+            <in>1951</in>
+            <out>2173</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-62">
+            <name>10  “And when it gets right in front of me, it just disappears.”</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2173</start>
+            <end>2393</end>
+            <in>2173</in>
+            <out>2393</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-63">
+            <name>11  60 miles away</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2393</start>
+            <end>2638</end>
+            <in>2393</in>
+            <out>2638</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-64">
+            <name>12  Distance ÷ time</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2638</start>
+            <end>2938</end>
+            <in>2638</in>
+            <out>2938</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-65">
+            <name>13  The later flight</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>2938</start>
+            <end>3167</end>
+            <in>2938</in>
+            <out>3167</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-66">
+            <name>14  Watch the brackets</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3167</start>
+            <end>3386</end>
+            <in>3167</in>
+            <out>3386</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-67">
+            <name>15  Two moving targets</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3386</start>
+            <end>3622</end>
+            <in>3386</in>
+            <out>3622</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-68">
+            <name>16  A second puzzle</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3622</start>
+            <end>3838</end>
+            <in>3622</in>
+            <out>3838</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-69">
+            <name>17  Clouds and glare</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>3838</start>
+            <end>4053</end>
+            <in>3838</in>
+            <out>4053</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-70">
+            <name>18  Cockpit audio</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4053</start>
+            <end>4259</end>
+            <in>4053</in>
+            <out>4259</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-71">
+            <name>19  What rotated?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4259</start>
+            <end>4485</end>
+            <in>4259</in>
+            <out>4485</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-72">
+            <name>20  A testable idea</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4485</start>
+            <end>4761</end>
+            <in>4485</in>
+            <out>4761</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-73">
+            <name>21  Find the dot</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4761</start>
+            <end>4961</end>
+            <in>4761</in>
+            <out>4961</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-74">
+            <name>22  Target acquisition</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>4961</start>
+            <end>5172</end>
+            <in>4961</in>
+            <out>5172</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-75">
+            <name>23  How high is it?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>5172</start>
+            <end>5388</end>
+            <in>5172</in>
+            <out>5388</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-76">
+            <name>24  25,000 feet</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>5388</start>
+            <end>5665</end>
+            <in>5388</in>
+            <out>5665</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-77">
+            <name>25  About 13,000 feet</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>5665</start>
+            <end>5944</end>
+            <in>5665</in>
+            <out>5944</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-78">
+            <name>26  Watch the fence</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>5944</start>
+            <end>6184</end>
+            <in>5944</in>
+            <out>6184</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-79">
+            <name>27  A moving viewpoint</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>6184</start>
+            <end>6427</end>
+            <in>6184</in>
+            <out>6427</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-80">
+            <name>28  Speed versus identity</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>6427</start>
+            <end>6671</end>
+            <in>6427</in>
+            <out>6671</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-81">
+            <name>29  Glowing Auras and ‘Black Money’: The Pentagon’s Mysterious U.F.O. Program</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>6671</start>
+            <end>6935</end>
+            <in>6671</in>
+            <out>6935</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-82">
+            <name>30  $22 million</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>6935</start>
+            <end>7224</end>
+            <in>6935</in>
+            <out>7224</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-83">
+            <name>31  Pentagon releases UFO videos for the record</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>7224</start>
+            <end>7491</end>
+            <in>7224</in>
+            <out>7491</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-84">
+            <name>32  UFO videos have been officially released by Pentagon</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>7491</start>
+            <end>7719</end>
+            <in>7491</in>
+            <out>7719</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-85">
+            <name>33  “...it only scratches the surface of research and materials available.”</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>7719</start>
+            <end>7954</end>
+            <in>7719</in>
+            <out>7954</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-86">
+            <name>34  A musician weighs in</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>7954</start>
+            <end>8223</end>
+            <in>7954</in>
+            <out>8223</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-87">
+            <name>35  The public record</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>8223</start>
+            <end>8511</end>
+            <in>8223</in>
+            <out>8511</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-88">
+            <name>36  144 reports</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>8511</start>
+            <end>8813</end>
+            <in>8511</in>
+            <out>8813</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-89">
+            <name>37  One balloon</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>8813</start>
+            <end>9050</end>
+            <in>8813</in>
+            <out>9050</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-90">
+            <name>38  80 reports</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>9050</start>
+            <end>9330</end>
+            <in>9050</in>
+            <out>9330</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-91">
+            <name>39  Same clock?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>9330</start>
+            <end>9536</end>
+            <in>9330</in>
+            <out>9536</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-92">
+            <name>40  A near miss</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>9536</start>
+            <end>9797</end>
+            <in>9536</in>
+            <out>9797</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-93">
+            <name>41  Under oath</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>9797</start>
+            <end>10066</end>
+            <in>9797</in>
+            <out>10066</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-94">
+            <name>42  Safety in the air</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>10066</start>
+            <end>10332</end>
+            <in>10066</in>
+            <out>10332</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-95">
+            <name>43  A firsthand account</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>10332</start>
+            <end>10588</end>
+            <in>10332</in>
+            <out>10588</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-96">
+            <name>44  A reported program</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>10588</start>
+            <end>10866</end>
+            <in>10588</in>
+            <out>10866</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-97">
+            <name>45  “Human or nonhuman biologics?”</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>10866</start>
+            <end>11116</end>
+            <in>10866</in>
+            <out>11116</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-98">
+            <name>46  Where is the sample?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>11116</start>
+            <end>11387</end>
+            <in>11116</in>
+            <out>11387</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-99">
+            <name>47  The Pentagon’s finding</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>11387</start>
+            <end>11641</end>
+            <in>11387</in>
+            <out>11641</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-100">
+            <name>48  What would help?</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>11641</start>
+            <end>11866</end>
+            <in>11641</in>
+            <out>11866</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-101">
+            <name>49  Match the sightlines</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>11866</start>
+            <end>12145</end>
+            <in>11866</in>
+            <out>12145</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-102">
+            <name>50  Three different questions</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>12145</start>
+            <end>12379</end>
+            <in>12145</in>
+            <out>12379</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-103">
+            <name>51  Your verdict</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>12379</start>
+            <end>12601</end>
+            <in>12379</in>
+            <out>12601</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <clipitem id="clipitem-104">
+            <name>52  Area 51</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>12601</start>
+            <end>12857</end>
+            <in>12601</in>
+            <out>12857</out>
+            <file id="file-2" />
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+        <track>
+          <clipitem id="clipitem-105">
+            <name>Music</name>
+            <enabled>TRUE</enabled>
+            <duration>12857</duration>
+            <rate>
+              <timebase>24</timebase>
+              <ntsc>FALSE</ntsc>
+            </rate>
+            <start>0</start>
+            <end>12857</end>
+            <in>0</in>
+            <out>12857</out>
+            <file id="file-3">
+              <name>Score.wav</name>
+              <pathurl>file://localhost/BeyondClassified/Audio/Score.wav</pathurl>
+              <rate>
+                <timebase>24</timebase>
+                <ntsc>FALSE</ntsc>
+              </rate>
+              <duration>12857</duration>
+              <media>
+                <audio>
+                  <samplecharacteristics>
+                    <depth>16</depth>
+                    <samplerate>48000</samplerate>
+                  </samplecharacteristics>
+                  <channelcount>1</channelcount>
+                </audio>
+              </media>
+            </file>
+            <sourcetrack>
+              <mediatype>audio</mediatype>
+              <trackindex>1</trackindex>
+            </sourcetrack>
+          </clipitem>
+          <enabled>TRUE</enabled>
+          <locked>FALSE</locked>
+        </track>
+      </audio>
+    </media>
+  </sequence>
+</xmeml>

@@ -1,0 +1,23 @@
+BEYOND CLASSIFIED    /    THE PENTAGON UFO FILES
+Premiere Pro interchange project    /    24 fps    /    12,857 frames
+
+1. Extract the whole folder. Create a blank project in Premiere Pro.
+2. Choose File > Import and select Episode01.xml (Final Cut Pro 7 XML).
+3. In Link Media, use Locate to match these three files by name.
+   Videos/Episode1.mp4
+   Audio/Voice.m4a
+   Audio/Score.m4a
+4. Open the imported sequence. Use File > Save As to create Episode01.prproj.
+   Optionally import Docs/Episode01.srt and drag it to time zero.
+
+V1 contains 52 edits referencing the rendered picture. Text, moves and graphics
+are baked into that picture. A1 contains 52 corresponding voice or radio edits.
+A2 contains music. These regenerated stems are premaster audio. For the exact
+release mix, use only the embedded soundtrack from the full episode MP4.
+The sequence starts at zero. If XML import is unavailable, drag the MP4 into
+a new sequence, mute its audio and align both stems at zero.
+
+Optional Import.jsx updates paths and imports the XML using a Premiere
+ExtendScript host. Manual import is sufficient. Premiere was unavailable for
+testing. This package contains XML, not a native Adobe project.
+Compact package. Full resolution assets are in the complete ZIP.
